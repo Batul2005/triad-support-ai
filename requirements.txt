@@ -1,0 +1,29 @@
+# --- Orchestration & LLM Adapters ---
+langgraph>=1.0.0
+langgraph-checkpoint-postgres>=2.0.0
+langchain-core>=1.0.0
+langchain-ollama>=0.3.0
+langchain-google-genai>=2.0.0
+# langchain-openai>=0.3.0
+# langchain-anthropic>=0.3.0
+
+# --- Local Memory & Embeddings ($0.00) ---
+chromadb>=1.4.0
+langchain-chroma>=1.0.0
+langchain-text-splitters>=1.0.0
+sentence-transformers>=3.0.0
+langchain-huggingface>=0.2.0
+
+# --- PostgreSQL, Queue & Validation ---
+SQLAlchemy>=2.0.0
+psycopg[binary,pool]>=3.2.0
+redis>=5.0.0
+celery>=5.5.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.0
+tenacity>=9.0.0
+
+# --- Dashboard UI ---
+streamlit>=1.40.0
+pandas>=2.2.0
